@@ -1,0 +1,152 @@
+:root {
+  --sky: #5c94fc;
+  --ink: #0b1020;
+  --panel: #11162a;
+  --accent: #ffcb05;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(circle at 50% 0%, #1b2447, #070912 70%);
+  color: #e8ecff;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+#game-shell {
+  width: min(840px, 100%);
+}
+
+#topbar {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#topbar h1 {
+  margin: 0;
+  font-size: clamp(22px, 4vw, 34px);
+  letter-spacing: 1px;
+  color: var(--accent);
+  text-shadow: 2px 2px 0 #b5360c;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+#stage {
+  position: relative;
+  border: 4px solid #0b1020;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+  background: var(--sky);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+  background: var(--sky);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(5, 8, 20, 0.72);
+  backdrop-filter: blur(2px);
+  transition: opacity 0.2s ease;
+}
+
+.overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.overlay-card {
+  text-align: center;
+  padding: 22px 26px;
+  background: var(--panel);
+  border: 2px solid #2a335c;
+  border-radius: 14px;
+  max-width: 460px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.overlay-card h2 {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 26px;
+}
+
+.overlay-card p {
+  margin: 0 0 14px;
+  opacity: 0.9;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 14px;
+  font-size: 13px;
+  margin-bottom: 18px;
+  opacity: 0.85;
+}
+
+kbd {
+  display: inline-block;
+  padding: 1px 6px;
+  border: 1px solid #4a5790;
+  border-bottom-width: 3px;
+  border-radius: 5px;
+  background: #1c2447;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+#start-btn {
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: linear-gradient(#ffd23f, #f59e0b);
+  color: #3a1c00;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #b5360c;
+  transition: transform 0.05s ease;
+}
+
+#start-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #b5360c;
+}
+
+#bottombar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  justify-content: center;
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.6;
+}

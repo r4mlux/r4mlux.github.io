@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Super Canvas Bros</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🍄</text></svg>" />
+  </head>
+  <body>
+    <div id="game-shell">
+      <header id="topbar">
+        <h1>Super&nbsp;Canvas&nbsp;Bros</h1>
+        <p class="subtitle">A Mario-style platformer · Vite + TypeScript + Canvas</p>
+      </header>
+
+      <div id="stage">
+        <canvas id="game" width="800" height="448"></canvas>
+
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <h2 id="overlay-title">Super Canvas Bros</h2>
+            <p id="overlay-text">Reach the flag, stomp the enemies, grab the coins!</p>
+            <div class="controls">
+              <span><kbd>&larr;</kbd><kbd>&rarr;</kbd> / <kbd>A</kbd><kbd>D</kbd> Move</span>
+              <span><kbd>Space</kbd> / <kbd>&uarr;</kbd> / <kbd>W</kbd> Jump</span>
+              <span><kbd>Shift</kbd> Run</span>
+              <span><kbd>R</kbd> Restart · <kbd>P</kbd> Pause</span>
+            </div>
+            <button id="start-btn">Press Enter / Click to Play</button>
+          </div>
+        </div>
+      </div>
+
+      <footer id="bottombar">
+        <span>Move: ← → / A D</span>
+        <span>Jump: Space / ↑ / W</span>
+        <span>Run: Shift</span>
+        <span>Restart: R</span>
+      </footer>
+    </div>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
