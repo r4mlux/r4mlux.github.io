@@ -17,4 +17,58 @@
 #     - tag: Rails
 #   timeline-side: right
 
-# Add your timeline entries below, following the example format
+- title: Universidad Arturo Prat
+  title-url: https://www.unap.cl/
+  date: Abril 2024 - Presente
+  subtitle: Desarrollador de sistemas
+  tags:
+    - tag: Desarrollo de sistemas
+    - tag: Desarrollo web
+  timeline-side: right
+
+- title: Desarrollador web autónomo
+  title-url: https://www.linkedin.com/in/felixguerrerov/
+  date: Enero 2022 - Abril 2024
+  subtitle: Desarrollo de sitios web, sistemas intranet, WordPress, VPS y auditorías de seguridad.
+  tags:
+    - tag: Desarrollo web
+    - tag: WordPress
+    - tag: VPS
+    - tag: Ciberseguridad
+  timeline-side: left
+
+- title: Soporte técnico autónomo
+  title-url: https://www.linkedin.com/in/felixguerrerov/
+  date: Enero 2018 - Abril 2024
+  subtitle: Mantenimiento, optimización, instalación de software y asesoría de hardware para computadores.
+  tags:
+    - tag: Soporte TI
+    - tag: Hardware
+    - tag: Sistemas operativos
+  timeline-side: right
+
+- title: Universidad Arturo Prat
+  title-url: https://www.unap.cl/
+  date: Junio 2019 - Julio 2021
+  subtitle: Técnico de soporte de TI
+  tags:
+    - tag: Soporte TI
+    - tag: Hardware
+    - tag: Telecomunicaciones
+  timeline-side: left
+
+- title: Instituto Profesional IACC
+  title-url: https://www.iacc.cl/
+  date: 2020
+  subtitle: Ingeniería en Informática, titulado
+  timeline-side: right
+
+- title: Universidad Arturo Prat
+  title-url: https://www.unap.cl/
+  date: 2015 - 2017
+  subtitle: Técnico de Nivel Superior en Computación e Informática, titulado
+  tags:
+    - tag: Programación web
+    - tag: Redes
+    - tag: Soporte TI
+  timeline-side: left

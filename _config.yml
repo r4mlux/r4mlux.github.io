@@ -2,19 +2,19 @@
 
 # GENERAL SITE SETTINGS
 # title: This will be displayed as the website's name in your browser tab.
-title: r4mlux
+title: Félix Guerrero
 # description: This will be meta HTML tag content. This can be ignored.
-description: Personal website powered by Jekyll
+description: Portafolio de Félix Guerrero, Ingeniero Informático especializado en desarrollo web, ciberseguridad y soporte TI
 # baseurl: The subpath of your site
 # > set this to "", if you renamed the repository to <user>.github.io
 baseurl: ""
 
 # LANDING PAGE
 # username: This will displayed on the landing page as your name.
-username: r4mlux
+username: Félix Guerrero
 # typing_text: This will be typed before 'scroll down for more'.
 # > set this to your job title, e.g. Fullstack Developer
-typing_text: Developer
+typing_text: Ingeniero Informático
 # email: Your E-Mail address for the email button.
 email: null
 # For every social button you want to display, set your username or userid
@@ -23,7 +23,7 @@ email: null
 github_username: r4mlux
 codepen_username: null
 dev_username: null
-linkedin_username: null
+linkedin_username: felixguerrerov
 twitter_username: null
 
 # ABOUT ME SECTION
@@ -32,9 +32,9 @@ twitter_username: null
 # > setting this to false, will omit the About Me section
 show_aboutme_card: true
 # about_me_title: The will be displayed as the title in the About Me section
-about_me_title: About Me
+about_me_title: Sobre mí
 # about_me_description: This will be displayed under the title.
-about_me_description: Welcome to my personal website. I am a developer passionate about technology and software. Feel free to explore my projects and skills below.
+about_me_description: Soy un ingeniero informático apasionado por la tecnología y la innovación. He desarrollado experiencia en desarrollo web, ciberseguridad y soporte TI. Busco nuevos desafíos donde pueda aplicar mis habilidades técnicas, compartir experiencias y seguir aprendiendo.
 
 # SKILLS SECTION
 # show_skills_card:
@@ -42,7 +42,7 @@ about_me_description: Welcome to my personal website. I am a developer passionat
 # > setting this to false, will omit the Skills section
 show_skills_card: true
 # about_me_title: The will be displayed as the title in the Skills section
-skills_title: Skills
+skills_title: Aptitudes
 
 # TIMELINE SECTION
 # show_timeline_card:
@@ -50,7 +50,7 @@ skills_title: Skills
 # > setting this to false, will omit the Timeline section
 show_timeline_card: true
 # timeline_title: The will be displayed as the title in the Timeline section
-timeline_title: Education & Experience
+timeline_title: Educación y experiencia
 # cv_download_link: The link where you host your cv.
 # > e.g. you share your cv on your dropbox, then add the dropbox link here
 cv_download_link: null
@@ -65,13 +65,13 @@ show_projects_card: true
 # > setting this to false, will omit your listed projects
 show_projects: true
 # projects_title: The will be displayed as the title of your projects
-projects_title: Projects
+projects_title: Proyectos
 # show_os_projects:
 # > setting this to true, will display your public projects on github
 # > setting this to false, will omit your public projects on github
 show_os_projects: true
 # os_projects_title: The will be displayed as the title of your open source projects
-os_projects_title: Open Source Projects
+os_projects_title: Proyectos de código abierto
 
 # CONTACT SECTION
 # show_contact_card:
@@ -79,9 +79,9 @@ os_projects_title: Open Source Projects
 # > setting this to false, will omit the Contact section
 show_contact_card: true
 # contact_title: The will be displayed as the title in the Contact section
-contact_title: Contact
+contact_title: Contacto
 # contact_description: This will be displayed under the title.
-contact_description: Feel free to reach out to me through any of the links below.
+contact_description: Puedes conectar conmigo a través de mis redes profesionales.
 
 # GITHUB-METADATA
 # Set this to your forked repository

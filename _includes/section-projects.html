@@ -9,7 +9,7 @@
         <p class="project-desc">{{project.descr}}</p>
         {% if project.demo %}
           <a class="highlight-link" href="{{project.demo}}" target="_blank" rel="noreferrer">
-            Demo
+            Ver demo
           </a>
         {% endif %}
         {% if project.tags %}
@@ -71,11 +71,11 @@
           <p class="project-desc">{{repository.description}}</p>
           {% if repository.homepage != "" and repository.homepage != nil %}
             <a class="highlight-link" href="{{repository.homepage}}" target="_blank" rel="noreferrer">
-              Demo
+              Ver demo
             </a>
           {% endif %}
           <a class="highlight-link" href="{{repository.html_url}}" target="_blank" rel="noreferrer">
-            Github
+            GitHub
           </a>
           {% if repository.topics %}
             <div class="tag-wrapper">
