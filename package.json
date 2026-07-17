@@ -1,12 +1,12 @@
 {
-  "name": "Neumorphism",
+  "name": "r4mlux.github.io",
   "version": "1.0.0",
-  "description": "",
+  "description": "Personal website powered by Jekyll",
   "scripts": {
     "dev": "gulp",
     "prod": "gulp build"
   },
-  "author": "Long Do",
+  "author": "r4mlux",
   "license": "MIT",
   "dependencies": {
     "browser-sync": "^2.26.12",
