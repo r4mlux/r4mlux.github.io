@@ -1,11 +1,12 @@
 var gulp = require('gulp');
 var browserSync = require('browser-sync');
-var sass = require('gulp-sass');
-var cssnano = require('gulp-cssnano');
-var prefix = require('gulp-autoprefixer');
+var sass = require('gulp-sass')(require('sass'));
+var postcss = require('gulp-postcss');
+var cssnano = require('cssnano');
+var prefix = require('gulp-autoprefixer').default;
 var concat = require('gulp-concat');
 var rename = require('gulp-rename');
-var uglify = require('gulp-uglify');
+var terser = require('gulp-terser');
 var cp = require('child_process');
 
 /**
@@ -16,13 +17,12 @@ function styles() {
     .src([ '_sass/*.scss' ])
     .pipe(
       sass({
-        includePaths: [ 'scss' ],
-        onError: browserSync.notify
-      })
+        includePaths: [ 'scss' ]
+      }).on('error', browserSync.notify)
     )
     .pipe(prefix([ 'last 3 versions', '> 1%', 'ie 8' ], { cascade: true }))
     .pipe(rename('main.min.css'))
-    .pipe(cssnano())
+    .pipe(postcss([cssnano()]))
     .pipe(gulp.dest('_site/assets/css/'))
     .pipe(browserSync.reload({ stream: true }))
     .pipe(gulp.dest('assets/css'));
@@ -32,7 +32,7 @@ function stylesVendors() {
   return gulp
     .src([ '_sass/vendors/*.css' ])
     .pipe(concat('vendors.min.css'))
-    .pipe(cssnano())
+    .pipe(postcss([cssnano()]))
     .pipe(gulp.dest('_site/assets/css/'))
     .pipe(gulp.dest('assets/css'));
 }
@@ -44,7 +44,7 @@ function scripts() {
   return gulp
     .src([ '_js/app.js' ])
     .pipe(rename('app.min.js'))
-    .pipe(uglify())
+    .pipe(terser())
     .pipe(gulp.dest('_site/assets/js'))
     .pipe(browserSync.reload({ stream: true }))
     .pipe(gulp.dest('assets/js'));
@@ -54,7 +54,7 @@ function scriptsVendors() {
   return gulp
     .src([ '_js/vendors/*.js' ])
     .pipe(concat('vendors.min.js'))
-    .pipe(uglify())
+    .pipe(terser())
     .pipe(gulp.dest('_site/assets/js'))
     .pipe(gulp.dest('assets/js'));
 }
@@ -134,5 +134,10 @@ var watch = gulp.parallel(watchData, watchMarkup, watchScripts, watchStyles);
  * Default task, running just `gulp` will compile the sass,
  * compile the Jekyll site, launch BrowserSync & watch files.
  */
+gulp.task('styles', styles);
+gulp.task('stylesVendors', stylesVendors);
+gulp.task('scripts', scripts);
+gulp.task('scriptsVendors', scriptsVendors);
+gulp.task('jekyll', jekyll);
 gulp.task('build', gulp.series(compile, jekyll));
 gulp.task('default', gulp.parallel(serve, watch));

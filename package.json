@@ -9,16 +9,20 @@
   "author": "r4mlux",
   "license": "MIT",
   "dependencies": {
-    "browser-sync": "^2.26.12",
-    "gulp": "^4.0.2",
-    "gulp-autoprefixer": "^7.0.1",
+    "browser-sync": "^3.0.4",
+    "gulp": "^5.0.1",
+    "gulp-autoprefixer": "^10.0.0",
     "gulp-concat": "^2.6.1",
-    "gulp-cssnano": "^2.1.3",
     "gulp-rename": "^2.0.0",
-    "gulp-sass": "^4.1.0",
-    "gulp-uglify": "^3.0.2",
-    "js-yaml": "^3.14.0",
+    "gulp-sass": "^5.1.0",
+    "gulp-terser": "^2.1.0",
+    "js-yaml": "^4.1.0",
     "lodash": "^4.17.21",
-    "node-sass": "^4.13.1"
+    "sass": "^1.77.0"
+  },
+  "devDependencies": {
+    "cssnano": "^8.0.2",
+    "gulp-postcss": "^10.0.0",
+    "postcss": "^8.5.19"
   }
 }
